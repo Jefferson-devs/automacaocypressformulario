@@ -1,0 +1,15 @@
+{
+  "nome": "Jefferson Souza",
+  "cpf": "12345678900",
+  "rg": "1234567",
+  "nascimento": "1990-01-01",
+  "telefone": "11999999999",
+  "email": "jefferson@example.com",
+  "endereco": "Rua Exemplo, 123",
+  "cep": "06454000",
+  "cidade": "Barueri",
+  "estado": "São Paulo",
+  "profissao": "Consultor",
+  "renda": "5000",
+  "senha": "senhaSegura123"
+}
